@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@prettier/plugin-xml": "^3.0.0",
-    "@salesforce/eslint-config-lwc": "^3.0.0",
+    "@salesforce/eslint-config-lwc": "^4.0.0",
     "@salesforce/eslint-plugin-aura": "^3.0.0",
     "@salesforce/sfdx-lwc-jest": "^8.0.0",
     "eslint": "^10.0.0",
